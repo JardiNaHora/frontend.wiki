@@ -33,7 +33,8 @@
 | RNF02 | O sistema deve ser seguro, protegendo os dados dos usuários e do veículo contra acessos não autorizados. | Implementação de medidas de segurança, como criptografia e autenticação |
 | RNF03 | O sistema deve ser confiável, garantindo a disponibilidade e a consistência das informações. | - |
 | RNF04 | O sistema deve ser fácil de usar, oferecendo uma interface intuitiva e amigável aos usuários. | - |
-| RNF05 | O sistema deve ser escalável, podendo suportar
+| RNF05 | O sistema deve ser escalável, podendo suportar um aumento na demanda de usuários, dados e funcionalidades. | Implementação de uma arquitetura escalável |
+| RNF06 | O sistema embarcado requer conexão com a internet, seja móvel ou Wi-Fi, para funcionar corretamente, utilizando o módulo GPS Neo-6Mv2 e o Sensor Acelerômetro e Giroscópio MPU-6050. | - |
 
 ## Tarefas Relacionadas ao Projeto
 
